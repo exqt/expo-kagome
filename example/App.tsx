@@ -151,8 +151,19 @@ export default function App() {
                     <Text>{`Base form: ${token.base_form}`}</Text>
                     <Text>{`Reading: ${token.reading}`}</Text>
                     <Text>{`Pronunciation: ${token.pronunciation}`}</Text>
+                    <Text>{`Dictionary: ${token.dictionary}`}</Text>
+                    <Text>{`Feature schema: ${token.feature_schema}`}</Text>
                     <Text>{`Part of Speech: ${token.pos.join(', ')}`}</Text>
                     <Text>{`Features: ${token.features.join(', ')}`}</Text>
+                    <Text>{`Lemma: ${token.feature_details.lemma}`}</Text>
+                    <Text>{`Orth: ${token.feature_details.orth}`}</Text>
+                    <Text>{`Pron: ${token.feature_details.pron}`}</Text>
+                    <Text>{`Orth base: ${token.feature_details.orth_base}`}</Text>
+                    <Text>{`Pron base: ${token.feature_details.pron_base}`}</Text>
+                    <Text>{`CType: ${token.feature_details.c_type}`}</Text>
+                    <Text>{`CForm: ${token.feature_details.c_form}`}</Text>
+                    <Text>{`LForm: ${token.feature_details.l_form}`}</Text>
+                    <Text>{`Goshu: ${token.feature_details.goshu}`}</Text>
                   </View>
                 </View>
               ))}
