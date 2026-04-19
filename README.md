@@ -21,15 +21,15 @@ wasm: 15MB
 # Install
 ### Bun
 ```
-bun add @kuzulabz/expo-kagome
+bun add @exqt/expo-kagome
 ```
 ### Yarn
 ```
-yarn add @kuzulabz/expo-kagome
+yarn add @exqt/expo-kagome
 ```
 ### Npm
 ```
-npm install @kuzulabz/expo-kagome
+npm install @exqt/expo-kagome
 ```
 
 ## Installation in bare React Native projects
@@ -40,9 +40,9 @@ For bare React Native projects, you must ensure that you have [installed and con
 Run `npx pod-install` after installing the npm package.
 
 # Usage
-[Full example](https://github.com/KuzuLabz/expo-kagome/blob/main/example/App.tsx)
+[Full example](https://github.com/exqt/expo-kagome/blob/main/example/App.tsx)
 ```ts
-import { getTokens } from '@kuzulabz/expo-kagome';
+import { getTokens } from '@exqt/expo-kagome';
 
 const text = '私は日本語を勉強しています。';
 const tokens = await getTokens(text);
@@ -55,7 +55,7 @@ Add ```config.resolver.assetExts.push('wasm');``` to your metro config file.
 
 #### Load WASM
 ```typescript
-import { initializeKagome, initializeKagomeAsync } from '@kuzulabz/expo-kagome';
+import { initializeKagome, initializeKagomeAsync } from '@exqt/expo-kagome';
 
 // for example, in App.tsx
 initializeKagome();
@@ -65,7 +65,7 @@ await initializeKagomeAsync();
 ```
 
 # API
-### [Functions](https://github.com/KuzuLabz/expo-kagome/blob/main/src/ExpoKagome.types.ts)
+### [Functions](https://github.com/exqt/expo-kagome/blob/main/src/ExpoKagome.types.ts)
 
 #### `getTokens(text: string): Promise<Token[]>`
 Basic tokenization
@@ -89,8 +89,8 @@ Generate a graph of the tokenization process in Graphvis dot format.
 - **mode**: [AnalyzeMode](#analyzemode) (default: normal)
 - **returns**: A Graphvis in [dot format](https://graphviz.org/doc/info/lang.html) (string)
 
-### [Types](https://github.com/KuzuLabz/expo-kagome/blob/main/src/ExpoKagome.types.ts)
-#### [Token](https://github.com/KuzuLabz/expo-kagome/blob/main/src/ExpoKagome.types.ts)
+### [Types](https://github.com/exqt/expo-kagome/blob/main/src/ExpoKagome.types.ts)
+#### [Token](https://github.com/exqt/expo-kagome/blob/main/src/ExpoKagome.types.ts)
 An object with the following properties:
   - **word_id**\<number\>: The ID of the token.
   - **word_position**\<number\>: The position of the token in the text.
@@ -133,4 +133,4 @@ For more information about these modes, refer to the [Kagome documentation](http
 
 # Contributing
 
-Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/KuzuLabz/expo-kagome/blob/main/CONTRIBUTING.md).
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/exqt/expo-kagome/blob/main/CONTRIBUTING.md).

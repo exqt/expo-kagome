@@ -1,5 +1,5 @@
 {
-  "name": "@kuzulabz/expo-kagome",
+  "name": "@exqt/expo-kagome",
   "version": "0.2.1",
   "description": "A Japanese morphological analyzer",
   "main": "build/index.js",
@@ -32,14 +32,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KuzuLabz/expo-kagome.git"
+    "url": "git+https://github.com/exqt/expo-kagome.git"
   },
   "bugs": {
-    "url": "https://github.com/KuzuLabz/expo-kagome/issues"
+    "url": "https://github.com/exqt/expo-kagome/issues"
   },
-  "author": "KuzuLabz <kuzulabz@gmail.com> (https://github.com/KuzuLabz)",
+  "author": "exqt (https://github.com/exqt)",
   "license": "MIT",
-  "homepage": "https://github.com/KuzuLabz/expo-kagome#readme",
+  "homepage": "https://github.com/exqt/expo-kagome#readme",
   "dependencies": {},
   "devDependencies": {
     "@types/react": "~19.1.3",
