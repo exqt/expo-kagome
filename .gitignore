@@ -66,3 +66,6 @@ golang/mobile/*.jar
 
 src/web/kagome.wasm
 golang/mobile/kagome-sources.jar
+
+.gocache
+.gopath
