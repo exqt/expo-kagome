@@ -8,7 +8,7 @@ import (
 	"strings"
 	"syscall/js"
 
-	"github.com/ikawaha/kagome-dict/ipa"
+	"github.com/ikawaha/kagome-dict/uni"
 	"github.com/ikawaha/kagome/v2/tokenizer"
 )
 
@@ -20,7 +20,7 @@ func wakati(_ js.Value, args []js.Value) interface{} {
 	if len(args) == 0 {
 		return nil
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return nil
 	}
@@ -39,7 +39,7 @@ func tokenize(_ js.Value, args []js.Value) interface{} {
 	if len(args) == 0 {
 		return nil
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return nil
 	}
@@ -67,7 +67,7 @@ func analyze(_ js.Value, args []js.Value) interface{} {
 	if len(args) == 0 {
 		return nil
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}
@@ -94,7 +94,7 @@ func graph(_ js.Value, args []js.Value) interface{} {
 	if len(args[0].String()) == 0 {
 		return ""
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}
@@ -111,7 +111,7 @@ func graph(_ js.Value, args []js.Value) interface{} {
 }
 
 func registerCallbacks() {
-	_ = ipa.Dict()
+	_ = uni.Dict()
 	js.Global().Set("tokenize", js.FuncOf(tokenize))
 	js.Global().Set("analyze", js.FuncOf(analyze))
 	js.Global().Set("wakati", js.FuncOf(wakati))

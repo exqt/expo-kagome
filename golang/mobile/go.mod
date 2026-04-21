@@ -2,7 +2,7 @@ module kagome-rn
 
 go 1.24.2
 
-require github.com/ikawaha/kagome-dict/ipa v1.2.5
+require github.com/ikawaha/kagome-dict/uni v1.2.5
 
 require (
 	golang.org/x/mobile v0.0.0-20250408133729-978277e7eaf7 // indirect

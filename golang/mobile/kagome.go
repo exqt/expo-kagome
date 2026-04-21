@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"encoding/json"
 
-	"github.com/ikawaha/kagome-dict/ipa"
+	"github.com/ikawaha/kagome-dict/uni"
 	"github.com/ikawaha/kagome/v2/tokenizer"
 )
 
@@ -22,7 +22,7 @@ func getJsonString(v any) string {
 }
 
 func Wakati(text string) string {
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}
@@ -38,7 +38,7 @@ func Tokenize(text string) string {
 		return ""
 	}
 
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}
@@ -66,7 +66,7 @@ func Analyze(text string, mode int) string {
 	if len(text) == 0 {
 		return ""
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}
@@ -94,7 +94,7 @@ func Graph(text string, mode int) string {
 	if len(text) == 0 {
 		return ""
 	}
-	t, err := tokenizer.New(ipa.Dict(), tokenizer.OmitBosEos())
+	t, err := tokenizer.New(uni.Dict(), tokenizer.OmitBosEos())
 	if err != nil {
 		return ""
 	}

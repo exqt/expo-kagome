@@ -17,8 +17,8 @@
     "expo-module": "expo-module",
     "open:ios": "xed example/ios",
     "open:android": "open -a \"Android Studio\" example/android",
-    "go-android": "cd golang/mobile && gomobile bind -target=android -o kagome.aar && mv kagome.aar ../../android/libs",
-    "go-ios": "cd golang/mobile && gomobile bind -target ios -o Kagome.xcframework && mv Kagome.xcframework ../../ios/Frameworks",
+    "go-android": "mkdir -p android/libs && cd golang/mobile && gomobile bind -target=android -androidapi=21 -o kagome.aar && mv kagome.aar ../../android/libs",
+    "go-ios": "mkdir -p ios/Frameworks && cd golang/mobile && gomobile bind -target ios -o Kagome.xcframework && mv Kagome.xcframework ../../ios/Frameworks",
     "go-web": "cd golang/web && GOOS=js GOARCH=wasm go build -o kagome.wasm main.go && mv kagome.wasm ../../src/web && cp \"$(go env GOROOT)/lib/wasm/wasm_exec.js\" ../../src/web",
     "go-build": "npm run go-android && npm run go-ios && npm run go-web"
   },

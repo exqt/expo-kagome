@@ -5,7 +5,7 @@
   <img alt="web" src="https://img.shields.io/badge/Web-grey?style=flat-square&logo=webassembly" />
 </div>
 
-A react native port of [Kagome](https://github.com/ikawaha/kagome) using the IPA dictionary.
+A react native port of [Kagome](https://github.com/ikawaha/kagome) using the UniDic dictionary.
 
 ### Sizes
 ```
